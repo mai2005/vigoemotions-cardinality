@@ -1,0 +1,18 @@
+{
+  "source_sha256": "d990d2f39a1115ab21a260cc64f78d89aec25b8bbdfe67fd14d3242125b2020a",
+  "data_sha256": {
+    "train": "9abcb2b7d9fadd9da043a3af43e8ee569f7099d87d20daf39a69e7e1a76c5624",
+    "val": "d3a473a65bf10d3d07423306a4324e94c9979d42d58f6a05cceb4cc1cc4fcab0",
+    "test": "620814a67ad5297cdcdac6369dbb223b4e95030b7b525d4466302f0288418e33"
+  },
+  "optional_input_sha256": {
+    "patterns.json": "4a9518ee4db218a85d110e18a033257ad84161101030c0f6bc59c7b0a7745dd7",
+    "teencode4.txt": "84ff629dcef4156e3b867dd4899defeb70502e47cfe0f57cff755f026d8a2619"
+  },
+  "seed": 42,
+  "python": "3.13.16",
+  "gpu": "Tesla T4",
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "transformers": "4.57.1"
+}

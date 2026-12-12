@@ -1,0 +1,96 @@
+{
+  "config": {
+    "name": "m4",
+    "data_dir": "ViGoEmotions/corpus",
+    "cache_dir": "cache",
+    "out_dir": "results",
+    "use_pyvi": true,
+    "model_name": "uitnlp/visobert",
+    "max_len": 200,
+    "batch_size": 32,
+    "lr": 0.001,
+    "epochs": 10,
+    "warmup_epochs": 1,
+    "dropout": 0.2,
+    "clip_grad": 1.0,
+    "amp": false,
+    "num_workers": 2,
+    "seed": 42,
+    "count_head": true,
+    "n_counts": 5,
+    "select_decoder": "d3",
+    "m0_checkpoint": "results/m0/seed42/best.pt",
+    "pad_to_max": true
+  },
+  "seed": 42,
+  "epochs": 10,
+  "best_epoch": 9,
+  "best_val_macro_f1": 0.6046187191406196,
+  "n_params": 97591329,
+  "train_seconds": 2003.1064848899841,
+  "device": "cuda",
+  "torch": "2.11.0+cu130",
+  "history": [
+    {
+      "epoch": 1,
+      "train_count_loss": 0.9211510645812899,
+      "val_macro_f1_d3": 0.5952265524377919,
+      "val_count_acc": 0.5396902226524686
+    },
+    {
+      "epoch": 2,
+      "train_count_loss": 0.6242917155850556,
+      "val_macro_f1_d3": 0.5987547641013121,
+      "val_count_acc": 0.5406582768635043
+    },
+    {
+      "epoch": 3,
+      "train_count_loss": 0.5245988384552113,
+      "val_macro_f1_d3": 0.5983679769610929,
+      "val_count_acc": 0.5275895450145208
+    },
+    {
+      "epoch": 4,
+      "train_count_loss": 0.477061832031844,
+      "val_macro_f1_d3": 0.6011497141794312,
+      "val_count_acc": 0.5329138431752178
+    },
+    {
+      "epoch": 5,
+      "train_count_loss": 0.4441066520068816,
+      "val_macro_f1_d3": 0.5963232497595393,
+      "val_count_acc": 0.5217812197483059
+    },
+    {
+      "epoch": 6,
+      "train_count_loss": 0.42162767003652435,
+      "val_macro_f1_d3": 0.6024276253431486,
+      "val_count_acc": 0.5367860600193611
+    },
+    {
+      "epoch": 7,
+      "train_count_loss": 0.4066533660462101,
+      "val_macro_f1_d3": 0.6011084842736064,
+      "val_count_acc": 0.5377541142303969
+    },
+    {
+      "epoch": 8,
+      "train_count_loss": 0.39460381646451453,
+      "val_macro_f1_d3": 0.5998125508111171,
+      "val_count_acc": 0.5295256534365924
+    },
+    {
+      "epoch": 9,
+      "train_count_loss": 0.3865825814308465,
+      "val_macro_f1_d3": 0.6046187191406196,
+      "val_count_acc": 0.5387221684414327
+    },
+    {
+      "epoch": 10,
+      "train_count_loss": 0.3807277620645741,
+      "val_macro_f1_d3": 0.6006336470658253,
+      "val_count_acc": 0.5329138431752178
+    }
+  ],
+  "m0_source": "/kaggle/input/datasets/phngmainguyntrn/best-42/best.pt"
+}
